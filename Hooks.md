@@ -1,0 +1,62 @@
+
+## class-admin.php
+
+- [`atmosphere_client_metadata`](atmosphere_client_metadata) Filters the OAuth client metadata served at the REST endpoint.
+
+## class-api.php
+
+- [`atmosphere_pre_apply_writes`](atmosphere_pre_apply_writes) Short-circuits the applyWrites call before it reaches the PDS.
+
+## class-atmosphere.php
+
+- [`atmosphere_publishing`](atmosphere_publishing)
+- [`atmosphere_should_publish_comment`](atmosphere_should_publish_comment) Filters whether a comment should be published to Bluesky.
+
+## class-backfill.php
+
+- [`atmosphere_backfill_limit`](atmosphere_backfill_limit) Filters the maximum number of posts to backfill.
+
+## class-base.php
+
+- [`the_content`](the_content)
+
+## class-client.php
+
+- [`atmosphere_oauth_redirect_uri`](atmosphere_oauth_redirect_uri) Filters the OAuth redirect URI.
+
+## class-comment.php
+
+- [`atmosphere_transform_comment`](atmosphere_transform_comment) Filters the app.bsky.feed.post comment reply record before publishing.
+
+## class-document.php
+
+- [`atmosphere_content_parser`](atmosphere_content_parser) Filters the content parser used for site.standard.document records.
+- [`atmosphere_document_content`](atmosphere_document_content) Filters the parsed content object before adding to the document record.
+- [`atmosphere_transform_document`](atmosphere_transform_document) Filters the site.standard.document record before publishing.
+
+## class-post-types.php
+
+- [`atmosphere_syncable_post_types`](atmosphere_syncable_post_types) Filters the post types that support ATmosphere publishing.
+
+## class-post.php
+
+- [`atmosphere_is_short_form_post`](atmosphere_is_short_form_post) Filters whether the post should be treated as short-form for Bluesky.
+- [`atmosphere_long_form_composition`](atmosphere_long_form_composition) Filters the long-form composition strategy for this post.
+- [`atmosphere_long_form_strategy_downgraded`](atmosphere_long_form_strategy_downgraded) Fires when a long-form strategy is silently downgraded to
+- [`atmosphere_teaser_thread_posts`](atmosphere_teaser_thread_posts) Filters the default teaser-thread post texts.
+- [`atmosphere_transform_bsky_post`](atmosphere_transform_bsky_post) This filter is documented in Post::transform() above.
+
+## class-publication.php
+
+- [`atmosphere_transform_publication`](atmosphere_transform_publication) Filters the site.standard.publication record.
+
+## class-publisher.php
+
+- [`atmosphere_publish_comment_result`](atmosphere_publish_comment_result) Fires after a comment publish attempt completes, with the final result.
+- [`atmosphere_publish_post_result`](atmosphere_publish_post_result) Fires after a post publish attempt completes, with the final result.
+- [`atmosphere_update_skipped_unsynced_post`](atmosphere_update_skipped_unsynced_post) Fires when `update_post()` skips a post that has no
+
+## class-reaction-sync.php
+
+- [`atmosphere_reaction_synced`](atmosphere_reaction_synced) Fires after a Bluesky reaction is synced as a WordPress comment.
+- [`atmosphere_should_sync_reply`](atmosphere_should_sync_reply) Filters whether a reply should be synced as a WordPress comment.
