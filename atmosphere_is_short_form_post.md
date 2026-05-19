@@ -41,16 +41,16 @@ add_filter( 'atmosphere_is_short_form_post', 'my_atmosphere_is_short_form_post_c
 
 ## Files
 
-- [includes/transformer/class-post.php:128](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-post.php#L128)
+- [includes/transformer/class-post.php:148](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-post.php#L148)
 ```php
 \apply_filters(
-				'atmosphere_is_short_form_post',
-				$this->is_short_form( $this->object ),
-				$this->object
-			)
+					'atmosphere_is_short_form_post',
+					$this->is_short_form( $this->object ),
+					$this->object
+				)
 ```
 
-- [includes/transformer/class-post.php:388](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-post.php#L388)
+- [includes/transformer/class-post.php:460](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-post.php#L460)
 ```php
 \apply_filters(
 				'atmosphere_is_short_form_post',

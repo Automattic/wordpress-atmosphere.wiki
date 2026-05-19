@@ -33,7 +33,12 @@ add_action( 'atmosphere_publish_post_result', 'my_atmosphere_publish_post_result
 
 ## Files
 
-- [includes/class-publisher.php:129](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/class-publisher.php#L129)
+- [includes/class-publisher.php:103](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/class-publisher.php#L103)
+```php
+\do_action( 'atmosphere_publish_post_result', $post, $result )
+```
+
+- [includes/class-publisher.php:142](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/class-publisher.php#L142)
 ```php
 \do_action( 'atmosphere_publish_post_result', $post, $result )
 ```

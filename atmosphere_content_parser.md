@@ -31,7 +31,7 @@ add_filter( 'atmosphere_content_parser', 'my_atmosphere_content_parser_callback'
 
 ## Files
 
-- [includes/transformer/class-document.php:186](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-document.php#L186)
+- [includes/transformer/class-document.php:228](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-document.php#L228)
 ```php
 \apply_filters( 'atmosphere_content_parser', null, $this->object )
 ```

@@ -33,7 +33,7 @@ add_action( 'atmosphere_update_skipped_unsynced_post', 'my_atmosphere_update_ski
 
 ## Files
 
-- [includes/class-publisher.php:583](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/class-publisher.php#L583)
+- [includes/class-publisher.php:657](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/class-publisher.php#L657)
 ```php
 \do_action( 'atmosphere_update_skipped_unsynced_post', $post )
 ```
