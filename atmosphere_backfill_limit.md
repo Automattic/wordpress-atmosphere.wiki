@@ -34,7 +34,7 @@ add_filter( 'atmosphere_backfill_limit', 'my_atmosphere_backfill_limit_callback'
 \apply_filters( 'atmosphere_backfill_limit', 10 )
 ```
 
-- [includes/wp-admin/class-admin.php:569](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/wp-admin/class-admin.php#L569)
+- [includes/wp-admin/class-admin.php:582](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/wp-admin/class-admin.php#L582)
 ```php
 \apply_filters( 'atmosphere_backfill_limit', 10 )
 ```
