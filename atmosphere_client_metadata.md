@@ -6,10 +6,10 @@ Filters MUST return an array containing:
 - `client_id`: non-empty string (advertised as the OAuth client
 identifier; should match `Client::client_id()`).
 - `redirect_uris`: non-empty list of non-empty strings, where
-every entry is rooted at this site's admin
-(`admin_url('')` prefix). Off-site / empty / non-string /
-nested-array entries cause the entire filter result to be
-rejected.
+every entry is rooted at this site's admin over HTTPS
+(`admin_url('', 'https')` prefix). Off-site / empty /
+non-string / HTTP-scheme / nested-array entries cause the
+entire filter result to be rejected.
 
 Anything else falls back to the unfiltered metadata. The
 metadata endpoint is public and the document advertises
@@ -30,10 +30,10 @@ the inbound `atmosphere_oauth_redirect_uri` filter.
  * - `client_id`: non-empty string (advertised as the OAuth client
  * identifier; should match `Client::client_id()`).
  * - `redirect_uris`: non-empty list of non-empty strings, where
- * every entry is rooted at this site's admin
- * (`admin_url('')` prefix). Off-site / empty / non-string /
- * nested-array entries cause the entire filter result to be
- * rejected.
+ * every entry is rooted at this site's admin over HTTPS
+ * (`admin_url('', 'https')` prefix). Off-site / empty /
+ * non-string / HTTP-scheme / nested-array entries cause the
+ * entire filter result to be rejected.
  * 
  * Anything else falls back to the unfiltered metadata. The
  * metadata endpoint is public and the document advertises
