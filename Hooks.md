@@ -43,6 +43,7 @@
 - [`atmosphere_is_short_form_post`](atmosphere_is_short_form_post) Filters whether the post should be treated as short-form for Bluesky.
 - [`atmosphere_long_form_composition`](atmosphere_long_form_composition) Filters the long-form composition strategy for this post.
 - [`atmosphere_long_form_strategy_downgraded`](atmosphere_long_form_strategy_downgraded) Fires when a long-form strategy is silently downgraded to
+- [`atmosphere_post_embed`](atmosphere_post_embed) Filters the embed attached to a Bluesky post record.
 - [`atmosphere_teaser_thread_posts`](atmosphere_teaser_thread_posts) Filters the default teaser-thread post texts.
 - [`atmosphere_transform_bsky_post`](atmosphere_transform_bsky_post) This filter is documented in Post::transform() above.
 
