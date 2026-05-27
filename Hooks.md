@@ -1,6 +1,7 @@
 
 ## class-admin.php
 
+- [`atmosphere_backfill_limit`](atmosphere_backfill_limit) Filters the maximum number of posts to backfill.
 - [`atmosphere_client_metadata`](atmosphere_client_metadata) Filters the OAuth client metadata served at the REST endpoint.
 
 ## class-api.php
@@ -11,10 +12,6 @@
 
 - [`atmosphere_publishing`](atmosphere_publishing)
 - [`atmosphere_should_publish_comment`](atmosphere_should_publish_comment) Filters whether a comment should be published to Bluesky.
-
-## class-backfill.php
-
-- [`atmosphere_backfill_limit`](atmosphere_backfill_limit) Filters the maximum number of posts to backfill.
 
 ## class-base.php
 
