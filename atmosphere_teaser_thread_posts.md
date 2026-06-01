@@ -49,7 +49,7 @@ add_filter( 'atmosphere_teaser_thread_posts', 'my_atmosphere_teaser_thread_posts
 
 ## Files
 
-- [includes/transformer/class-post.php:1061](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-post.php#L1061)
+- [includes/transformer/class-post.php:1236](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-post.php#L1236)
 ```php
 \apply_filters( 'atmosphere_teaser_thread_posts', $default, $this->object )
 ```
