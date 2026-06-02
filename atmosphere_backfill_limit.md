@@ -29,7 +29,7 @@ add_filter( 'atmosphere_backfill_limit', 'my_atmosphere_backfill_limit_callback'
 
 ## Files
 
-- [includes/wp-admin/class-admin.php:590](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/wp-admin/class-admin.php#L590)
+- [includes/wp-admin/class-admin.php:604](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/wp-admin/class-admin.php#L604)
 ```php
 \apply_filters( 'atmosphere_backfill_limit', 10 )
 ```
