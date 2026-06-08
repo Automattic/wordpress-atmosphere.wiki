@@ -12,6 +12,10 @@
 - [`atmosphere_publishing`](atmosphere_publishing)
 - [`atmosphere_should_publish_comment`](atmosphere_should_publish_comment) Filters whether a comment should be published to Bluesky.
 
+## class-backfill.php
+
+- [`atmosphere_backfill_query_chunk_size`](atmosphere_backfill_query_chunk_size) Filters the page size for the paged unsynced-posts walk.
+
 ## class-base.php
 
 - [`the_content`](the_content)
@@ -57,7 +61,3 @@
 
 - [`atmosphere_reaction_synced`](atmosphere_reaction_synced) Fires after a Bluesky reaction is synced as a WordPress comment.
 - [`atmosphere_should_sync_reply`](atmosphere_should_sync_reply) Filters whether a reply should be synced as a WordPress comment.
-
-## class-settings-fields.php
-
-- [`atmosphere_backfill_limit`](atmosphere_backfill_limit) Filters the maximum number of posts to backfill.
