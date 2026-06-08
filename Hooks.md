@@ -1,7 +1,6 @@
 
 ## class-admin.php
 
-- [`atmosphere_backfill_limit`](atmosphere_backfill_limit) Filters the maximum number of posts to backfill.
 - [`atmosphere_client_metadata`](atmosphere_client_metadata) Filters the OAuth client metadata served at the REST endpoint.
 
 ## class-api.php
@@ -58,3 +57,7 @@
 
 - [`atmosphere_reaction_synced`](atmosphere_reaction_synced) Fires after a Bluesky reaction is synced as a WordPress comment.
 - [`atmosphere_should_sync_reply`](atmosphere_should_sync_reply) Filters whether a reply should be synced as a WordPress comment.
+
+## class-settings-fields.php
+
+- [`atmosphere_backfill_limit`](atmosphere_backfill_limit) Filters the maximum number of posts to backfill.
