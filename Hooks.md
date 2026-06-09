@@ -6,6 +6,7 @@
 ## class-api.php
 
 - [`atmosphere_pre_apply_writes`](atmosphere_pre_apply_writes) Short-circuits the applyWrites call before it reaches the PDS.
+- [`atmosphere_pre_upload_blob`](atmosphere_pre_upload_blob) Short-circuits the uploadBlob call before it reaches the PDS.
 
 ## class-atmosphere.php
 

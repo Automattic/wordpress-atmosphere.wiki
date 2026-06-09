@@ -51,7 +51,7 @@ add_filter( 'atmosphere_pre_apply_writes', 'my_atmosphere_pre_apply_writes_callb
 
 ## Files
 
-- [includes/class-api.php:286](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/class-api.php#L286)
+- [includes/class-api.php:314](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/class-api.php#L314)
 ```php
 \apply_filters( 'atmosphere_pre_apply_writes', null, $writes )
 ```
