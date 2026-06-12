@@ -25,6 +25,11 @@ add_filter( 'the_content', 'my_the_content_callback' );
 \apply_filters( 'the_content', $post->post_content )
 ```
 
+- [includes/content-parser/class-parser-base.php:143](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/content-parser/class-parser-base.php#L143)
+```php
+\apply_filters( 'the_content', $post->post_content )
+```
+
 
 
 [← All Hooks](Hooks)

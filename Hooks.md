@@ -35,6 +35,10 @@
 - [`atmosphere_document_content`](atmosphere_document_content) Filters the parsed content object before adding to the document record.
 - [`atmosphere_transform_document`](atmosphere_transform_document) Filters the site.standard.document record before publishing.
 
+## class-markpub.php
+
+- [`atmosphere_html_to_markdown`](atmosphere_html_to_markdown) Filters the markdown produced from post content.
+
 ## class-post-types.php
 
 - [`atmosphere_syncable_post_types`](atmosphere_syncable_post_types) Filters the post types that support ATmosphere publishing.

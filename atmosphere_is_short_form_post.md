@@ -50,7 +50,7 @@ add_filter( 'atmosphere_is_short_form_post', 'my_atmosphere_is_short_form_post_c
 				)
 ```
 
-- [includes/transformer/class-post.php:1224](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-post.php#L1224)
+- [includes/transformer/class-post.php:1249](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-post.php#L1249)
 ```php
 \apply_filters(
 				'atmosphere_is_short_form_post',
