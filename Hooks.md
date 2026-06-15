@@ -66,3 +66,7 @@
 
 - [`atmosphere_reaction_synced`](atmosphere_reaction_synced) Fires after a Bluesky reaction is synced as a WordPress comment.
 - [`atmosphere_should_sync_reply`](atmosphere_should_sync_reply) Filters whether a reply should be synced as a WordPress comment.
+
+## functions.php
+
+- [`atmosphere_debug_log`](atmosphere_debug_log) Filters whether an ATmosphere debug message is written to the error log.
