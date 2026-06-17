@@ -1,8 +1,4 @@
 
-## class-admin.php
-
-- [`atmosphere_client_metadata`](atmosphere_client_metadata) Filters the OAuth client metadata served at the REST endpoint.
-
 ## class-api.php
 
 - [`atmosphere_pre_apply_writes`](atmosphere_pre_apply_writes) Short-circuits the applyWrites call before it reaches the PDS.
@@ -20,6 +16,10 @@
 ## class-base.php
 
 - [`the_content`](the_content)
+
+## class-client-metadata-controller.php
+
+- [`atmosphere_client_metadata`](atmosphere_client_metadata) Filters the OAuth client metadata served at the REST endpoint.
 
 ## class-client.php
 

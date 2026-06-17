@@ -41,7 +41,7 @@ add_filter( 'atmosphere_is_short_form_post', 'my_atmosphere_is_short_form_post_c
 
 ## Files
 
-- [includes/transformer/class-post.php:206](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-post.php#L206)
+- [includes/transformer/class-post.php:324](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-post.php#L324)
 ```php
 \apply_filters(
 					'atmosphere_is_short_form_post',
@@ -50,7 +50,7 @@ add_filter( 'atmosphere_is_short_form_post', 'my_atmosphere_is_short_form_post_c
 				)
 ```
 
-- [includes/transformer/class-post.php:1247](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-post.php#L1247)
+- [includes/transformer/class-post.php:1375](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-post.php#L1375)
 ```php
 \apply_filters(
 				'atmosphere_is_short_form_post',
