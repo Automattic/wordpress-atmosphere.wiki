@@ -5,9 +5,12 @@ Short-form posts publish natively (post body as text, no external
 embed card). Long-form posts use the teaser composition (title +
 excerpt + permalink) with an external card linking back to
 WordPress. The default discriminator mirrors the ActivityPub
-plugin's Post::get_type() logic: short-form when the post type
-does not support titles, the post has an empty title, or the
-post has any non-empty post_format.
+plugin's Post::get_type() logic — short-form when the post type
+does not support titles, the post has an empty title, or the post
+has any non-empty post_format — but additionally treats a post
+whose body overflows the 300-character native cap as long-form, so
+a long, titleless link-blog post links back to the original
+instead of being truncated.
 
 ## Auto-generated Example
 
@@ -19,9 +22,12 @@ post has any non-empty post_format.
  * embed card). Long-form posts use the teaser composition (title +
  * excerpt + permalink) with an external card linking back to
  * WordPress. The default discriminator mirrors the ActivityPub
- * plugin's Post::get_type() logic: short-form when the post type
- * does not support titles, the post has an empty title, or the
- * post has any non-empty post_format.
+ * plugin's Post::get_type() logic — short-form when the post type
+ * does not support titles, the post has an empty title, or the post
+ * has any non-empty post_format — but additionally treats a post
+ * whose body overflows the 300-character native cap as long-form, so
+ * a long, titleless link-blog post links back to the original
+ * instead of being truncated.
  *
  * @param bool    $is_short 
  * @param WP_Post $post 
@@ -41,16 +47,7 @@ add_filter( 'atmosphere_is_short_form_post', 'my_atmosphere_is_short_form_post_c
 
 ## Files
 
-- [includes/transformer/class-post.php:324](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-post.php#L324)
-```php
-\apply_filters(
-					'atmosphere_is_short_form_post',
-					$this->is_short_form( $this->object ),
-					$this->object
-				)
-```
-
-- [includes/transformer/class-post.php:1375](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-post.php#L1375)
+- [includes/transformer/class-post.php:1425](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-post.php#L1425)
 ```php
 \apply_filters(
 				'atmosphere_is_short_form_post',
