@@ -4,21 +4,26 @@
 /**
  * Callback function for the 'the_content' filter.
  *
- * @param mixed $post_content 
+ * @param mixed $object->post_content 
  * @return mixed The filtered value.
  */
-function my_the_content_callback( $post_content ) {
+function my_the_content_callback( $object->post_content ) {
     // Your code here.
-    return $post_content;
+    return $object->post_content;
 }
 add_filter( 'the_content', 'my_the_content_callback' );
 ```
 
 ## Parameters
 
-- `$post_content`
+- `$object->post_content` Other variable names: `$post_content`
 
 ## Files
+
+- [includes/transformer/class-post.php:1418](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-post.php#L1418)
+```php
+\apply_filters( 'the_content', $this->object->post_content )
+```
 
 - [includes/transformer/class-base.php:199](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-base.php#L199)
 ```php
