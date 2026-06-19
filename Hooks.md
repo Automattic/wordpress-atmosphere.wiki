@@ -13,6 +13,10 @@
 
 - [`atmosphere_backfill_query_chunk_size`](atmosphere_backfill_query_chunk_size) Filters the page size for the paged unsynced-posts walk.
 
+## class-blocks.php
+
+- [`atmosphere_register_reactions_block`](atmosphere_register_reactions_block) Filters whether to register the Bluesky reactions block.
+
 ## class-client-metadata-controller.php
 
 - [`atmosphere_client_metadata`](atmosphere_client_metadata) Filters the OAuth client metadata served at the REST endpoint.
@@ -67,3 +71,7 @@
 ## functions.php
 
 - [`atmosphere_debug_log`](atmosphere_debug_log) Filters whether an ATmosphere debug message is written to the error log.
+
+## render.php
+
+- [`atmosphere_reactions_max_items`](atmosphere_reactions_max_items)
