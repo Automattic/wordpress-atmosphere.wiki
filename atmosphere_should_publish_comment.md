@@ -25,7 +25,7 @@ add_filter( 'atmosphere_should_publish_comment', 'my_atmosphere_should_publish_c
 
 ## Files
 
-- [includes/class-atmosphere.php:1130](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/class-atmosphere.php#L1130)
+- [includes/class-atmosphere.php:1131](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/class-atmosphere.php#L1131)
 ```php
 \apply_filters( 'atmosphere_should_publish_comment', $should, $comment )
 ```

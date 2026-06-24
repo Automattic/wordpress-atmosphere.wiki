@@ -23,11 +23,11 @@ add_filter( 'atmosphere_transform_bsky_post', 'my_atmosphere_transform_bsky_post
 
 - *`array`* `$record` Bsky post record.
 - *`WP_Post`* `$post` WordPress post.
-- *`array`* `$context` Additional composition context.
+- *`array`* `$context` Additional composition context. Keys:
 
 ## Files
 
-- [includes/transformer/class-post.php:442](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-post.php#L442)
+- [includes/transformer/class-post.php:579](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-post.php#L579)
 ```php
 \apply_filters(
 			'atmosphere_transform_bsky_post',
@@ -37,16 +37,17 @@ add_filter( 'atmosphere_transform_bsky_post', 'my_atmosphere_transform_bsky_post
 				'strategy'        => $is_short ? 'short-form' : 'link-card',
 				'thread_index'    => 0,
 				'is_thread_reply' => false,
+				'is_custom_text'  => $custom,
 			)
 		)
 ```
 
-- [includes/transformer/class-post.php:2333](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-post.php#L2333)
+- [includes/transformer/class-post.php:2493](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-post.php#L2493)
 ```php
 \apply_filters( 'atmosphere_transform_bsky_post', $record, $this->object, $context )
 ```
 
-- [includes/transformer/class-post.php:2398](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-post.php#L2398)
+- [includes/transformer/class-post.php:2558](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-post.php#L2558)
 ```php
 \apply_filters(
 			'atmosphere_transform_bsky_post',
@@ -56,6 +57,7 @@ add_filter( 'atmosphere_transform_bsky_post', 'my_atmosphere_transform_bsky_post
 				'strategy'        => 'link-card',
 				'thread_index'    => 0,
 				'is_thread_reply' => false,
+				'is_custom_text'  => false,
 			)
 		)
 ```
