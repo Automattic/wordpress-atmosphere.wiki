@@ -70,6 +70,8 @@
 
 ## functions.php
 
+- [`atmosphere_appview_host`](atmosphere_appview_host) Filters the base of AT Protocol appview web links.
+- [`atmosphere_appview_url`](atmosphere_appview_url) Filters the fully assembled AT Protocol appview web URL.
 - [`atmosphere_debug_log`](atmosphere_debug_log) Filters whether an ATmosphere debug message is written to the error log.
 
 ## render.php
