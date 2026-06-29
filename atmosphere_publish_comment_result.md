@@ -31,7 +31,7 @@ add_action( 'atmosphere_publish_comment_result', 'my_atmosphere_publish_comment_
 
 ## Files
 
-- [includes/class-publisher.php:1602](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/class-publisher.php#L1602)
+- [includes/class-publisher.php:1640](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/class-publisher.php#L1640)
 ```php
 \do_action( 'atmosphere_publish_comment_result', $comment, $result )
 ```
