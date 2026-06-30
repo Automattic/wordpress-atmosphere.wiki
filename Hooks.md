@@ -33,6 +33,9 @@
 
 - [`atmosphere_content_parser`](atmosphere_content_parser) Filters the content parser used for site.standard.document records.
 - [`atmosphere_document_content`](atmosphere_document_content) Filters the parsed content object before adding to the document record.
+- [`atmosphere_document_contributors`](atmosphere_document_contributors) Filters the site.standard.document contributor list.
+- [`atmosphere_document_labels`](atmosphere_document_labels) Filters the site.standard.document self-labels object.
+- [`atmosphere_document_links`](atmosphere_document_links) Filters the site.standard.document links union.
 - [`atmosphere_transform_document`](atmosphere_transform_document) Filters the site.standard.document record before publishing.
 
 ## class-markpub.php
@@ -55,6 +58,8 @@
 
 ## class-publication.php
 
+- [`atmosphere_publication_labels`](atmosphere_publication_labels) Filters the site.standard.publication self-labels object.
+- [`atmosphere_publication_show_in_discover`](atmosphere_publication_show_in_discover) Filters whether the publication appears in standard.site discovery.
 - [`atmosphere_transform_publication`](atmosphere_transform_publication) Filters the site.standard.publication record.
 
 ## class-publisher.php
