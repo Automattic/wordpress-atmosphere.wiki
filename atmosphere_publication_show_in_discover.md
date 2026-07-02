@@ -39,7 +39,7 @@ add_filter( 'atmosphere_publication_show_in_discover', 'my_atmosphere_publicatio
 
 ## Files
 
-- [includes/transformer/class-publication.php:126](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-publication.php#L126)
+- [includes/transformer/class-publication.php:159](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-publication.php#L159)
 ```php
 \apply_filters(
 			'atmosphere_publication_show_in_discover',

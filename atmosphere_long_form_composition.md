@@ -25,12 +25,12 @@ add_filter( 'atmosphere_long_form_composition', 'my_atmosphere_long_form_composi
 
 ## Files
 
-- [includes/transformer/class-post.php:340](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-post.php#L340)
+- [includes/transformer/class-post.php:424](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-post.php#L424)
 ```php
 \apply_filters( 'atmosphere_long_form_composition', 'link-card', $this->object )
 ```
 
-- [includes/transformer/class-post.php:1930](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-post.php#L1930)
+- [includes/transformer/class-post.php:2032](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-post.php#L2032)
 ```php
 \apply_filters( 'atmosphere_long_form_composition', 'link-card', $this->object )
 ```

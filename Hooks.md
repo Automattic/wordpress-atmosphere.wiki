@@ -56,6 +56,10 @@
 - [`atmosphere_transform_bsky_post`](atmosphere_transform_bsky_post) This filter is documented in Post::transform() above.
 - [`the_content`](the_content)
 
+## class-preview.php
+
+- [`atmosphere_atproto_preview_transformers`](atmosphere_atproto_preview_transformers) Filters the transformers offered by the `?atproto` preview endpoint.
+
 ## class-publication.php
 
 - [`atmosphere_publication_labels`](atmosphere_publication_labels) Filters the site.standard.publication self-labels object.

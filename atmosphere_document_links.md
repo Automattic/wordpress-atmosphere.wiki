@@ -31,7 +31,7 @@ add_filter( 'atmosphere_document_links', 'my_atmosphere_document_links_callback'
 
 ## Files
 
-- [includes/transformer/class-document.php:144](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-document.php#L144)
+- [includes/transformer/class-document.php:176](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-document.php#L176)
 ```php
 \apply_filters( 'atmosphere_document_links', null, $this->object )
 ```
