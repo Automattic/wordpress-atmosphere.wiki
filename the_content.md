@@ -20,12 +20,12 @@ add_filter( 'the_content', 'my_the_content_callback' );
 
 ## Files
 
-- [includes/transformer/class-post.php:1677](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-post.php#L1677)
+- [includes/transformer/class-post.php:2010](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-post.php#L2010)
 ```php
 \apply_filters( 'the_content', $this->object->post_content )
 ```
 
-- [includes/transformer/class-base.php:217](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-base.php#L217)
+- [includes/transformer/class-base.php:234](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-base.php#L234)
 ```php
 \apply_filters( 'the_content', $post->post_content )
 ```

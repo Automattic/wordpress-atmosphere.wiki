@@ -28,6 +28,7 @@
 
 ## class-comment.php
 
+- [`atmosphere_resolve_comment_mentions`](atmosphere_resolve_comment_mentions) `#mention` facets.
 - [`atmosphere_transform_comment`](atmosphere_transform_comment) Filters the app.bsky.feed.post comment reply record before publishing.
 
 ## class-document.php
@@ -39,9 +40,17 @@
 - [`atmosphere_document_links`](atmosphere_document_links) Filters the site.standard.document links union.
 - [`atmosphere_transform_document`](atmosphere_transform_document) Filters the site.standard.document record before publishing.
 
+## class-facet.php
+
+- [`atmosphere_mention_didweb_fallback`](atmosphere_mention_didweb_fallback) Filters whether an unresolvable handle falls back to `did:web:<handle>`.
+
 ## class-markpub.php
 
 - [`atmosphere_html_to_markdown`](atmosphere_html_to_markdown) Filters the markdown produced from post content.
+
+## class-mention.php
+
+- [`atmosphere_link_mention`](atmosphere_link_mention) The display linkifier does no network lookup, so by default
 
 ## class-post-types.php
 
