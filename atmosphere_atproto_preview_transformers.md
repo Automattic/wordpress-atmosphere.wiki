@@ -33,7 +33,7 @@ add_filter( 'atmosphere_atproto_preview_transformers', 'my_atmosphere_atproto_pr
 
 ## Files
 
-- [includes/transformer/class-preview.php:218](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-preview.php#L218)
+- [includes/transformer/class-preview.php:221](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-preview.php#L221)
 ```php
 \apply_filters( 'atmosphere_atproto_preview_transformers', $defaults, $post )
 ```
