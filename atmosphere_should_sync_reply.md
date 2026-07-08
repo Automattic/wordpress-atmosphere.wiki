@@ -51,7 +51,7 @@ add_filter( 'atmosphere_should_sync_reply', 'my_atmosphere_should_sync_reply_cal
 
 ## Files
 
-- [includes/class-reaction-sync.php:624](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/class-reaction-sync.php#L624)
+- [includes/class-reaction-sync.php:642](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/class-reaction-sync.php#L642)
 ```php
 \apply_filters(
 			'atmosphere_should_sync_reply',

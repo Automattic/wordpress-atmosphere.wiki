@@ -27,7 +27,7 @@ add_action( 'atmosphere_reaction_synced', 'my_atmosphere_reaction_synced_callbac
 
 ## Files
 
-- [includes/class-reaction-sync.php:837](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/class-reaction-sync.php#L837)
+- [includes/class-reaction-sync.php:855](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/class-reaction-sync.php#L855)
 ```php
 \do_action( 'atmosphere_reaction_synced', $comment_id, $notification, $post_id, $comment_type )
 ```
