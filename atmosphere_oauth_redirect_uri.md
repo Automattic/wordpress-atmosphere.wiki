@@ -37,7 +37,7 @@ add_filter( 'atmosphere_oauth_redirect_uri', 'my_atmosphere_oauth_redirect_uri_c
 
 ## Files
 
-- [includes/oauth/class-client.php:194](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/oauth/class-client.php#L194)
+- [includes/oauth/class-client.php:219](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/oauth/class-client.php#L219)
 ```php
 \apply_filters( 'atmosphere_oauth_redirect_uri', $uri )
 ```
