@@ -85,6 +85,7 @@
 ## class-reaction-sync.php
 
 - [`atmosphere_reaction_synced`](atmosphere_reaction_synced) Fires after a Bluesky reaction is synced as a WordPress comment.
+- [`atmosphere_reply_backfill_batch_size`](atmosphere_reply_backfill_batch_size) Filters how many posts the automatic reply backfill checks per run.
 - [`atmosphere_should_sync_reply`](atmosphere_should_sync_reply) Filters whether a reply should be synced as a WordPress comment.
 
 ## functions.php
