@@ -35,7 +35,7 @@ add_filter( 'atmosphere_publish_retry_delays', 'my_atmosphere_publish_retry_dela
 
 ## Files
 
-- [includes/class-atmosphere.php:2056](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/class-atmosphere.php#L2056)
+- [includes/class-atmosphere.php:2072](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/class-atmosphere.php#L2072)
 ```php
 \apply_filters( 'atmosphere_publish_retry_delays', self::PUBLISH_RETRY_DELAYS )
 ```
