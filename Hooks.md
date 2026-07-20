@@ -24,7 +24,10 @@
 
 ## class-client.php
 
+- [`atmosphere_connected`](atmosphere_connected) Fires after an AT Protocol account is connected.
+- [`atmosphere_disconnected`](atmosphere_disconnected) Fires after the AT Protocol connection is torn down.
 - [`atmosphere_oauth_redirect_uri`](atmosphere_oauth_redirect_uri) Filters the OAuth redirect URI.
+- [`atmosphere_reauth_required`](atmosphere_reauth_required) Fires when the connection first enters a reauth-required state.
 
 ## class-comment.php
 
@@ -92,8 +95,14 @@
 
 - [`atmosphere_appview_host`](atmosphere_appview_host) Filters the base of AT Protocol appview web links.
 - [`atmosphere_appview_url`](atmosphere_appview_url) Filters the fully assembled AT Protocol appview web URL.
+- [`atmosphere_connection_only_mode`](atmosphere_connection_only_mode) Filters whether ATmosphere runs purely as a connection layer.
 - [`atmosphere_debug_log`](atmosphere_debug_log) Filters whether an ATmosphere debug message is written to the error log.
+- [`atmosphere_handle_typeahead_url`](atmosphere_handle_typeahead_url) Filters the handle typeahead endpoint used across the plugin's admin UI.
+- [`atmosphere_should_auto_publish`](atmosphere_should_auto_publish) Filters whether posts are automatically cross-posted to Bluesky on publish.
 - [`atmosphere_should_publish_comments`](atmosphere_should_publish_comments) Filters whether local WordPress comments may be published to Bluesky as replies.
+- [`atmosphere_should_sync_publication`](atmosphere_should_sync_publication) Filters whether the site.standard.publication record is synced automatically.
+- [`atmosphere_should_sync_reactions`](atmosphere_should_sync_reactions) Filters whether Bluesky likes and reposts are imported as comments.
+- [`atmosphere_should_sync_replies`](atmosphere_should_sync_replies) Filters whether Bluesky replies are imported as comments.
 
 ## render.php
 

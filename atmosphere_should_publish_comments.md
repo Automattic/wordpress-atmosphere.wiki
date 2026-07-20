@@ -1,10 +1,10 @@
 
 Filters whether local WordPress comments may be published to Bluesky as replies.
 
-Runs last, so it has the final say over the stored setting — a host
-plugin can force outgoing writes off (or back on) regardless of the
-saved preference. The override is on effective behavior, not the
-option, so the stored preference survives untouched.
+Runs last, so it has the final say over the stored setting and
+writes off (or back on) regardless of the saved preference. The override
+is on effective behavior, not the option, so the stored preference
+survives untouched.
 
 ## Auto-generated Example
 
@@ -12,10 +12,10 @@ option, so the stored preference survives untouched.
 /**
  * Filters whether local WordPress comments may be published to Bluesky as replies.
  * 
- * Runs last, so it has the final say over the stored setting — a host
- * plugin can force outgoing writes off (or back on) regardless of the
- * saved preference. The override is on effective behavior, not the
- * option, so the stored preference survives untouched.
+ * Runs last, so it has the final say over the stored setting and
+ * writes off (or back on) regardless of the saved preference. The override
+ * is on effective behavior, not the option, so the stored preference
+ * survives untouched.
  *
  * @param bool $enabled 
  * @return bool The filtered value.
@@ -33,7 +33,7 @@ add_filter( 'atmosphere_should_publish_comments', 'my_atmosphere_should_publish_
 
 ## Files
 
-- [includes/functions.php:477](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/functions.php#L477)
+- [includes/functions.php:529](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/functions.php#L529)
 ```php
 \apply_filters( 'atmosphere_should_publish_comments', $enabled )
 ```

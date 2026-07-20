@@ -31,7 +31,7 @@ add_filter( 'atmosphere_reply_backfill_batch_size', 'my_atmosphere_reply_backfil
 
 ## Files
 
-- [includes/class-reaction-sync.php:505](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/class-reaction-sync.php#L505)
+- [includes/class-reaction-sync.php:533](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/class-reaction-sync.php#L533)
 ```php
 \apply_filters(
 				'atmosphere_reply_backfill_batch_size',
