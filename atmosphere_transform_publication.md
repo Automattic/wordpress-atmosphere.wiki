@@ -29,7 +29,7 @@ add_filter( 'atmosphere_transform_publication', 'my_atmosphere_transform_publica
 
 ## Files
 
-- [includes/transformer/class-publication.php:183](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-publication.php#L183)
+- [includes/transformer/class-publication.php:207](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-publication.php#L207)
 ```php
 \apply_filters( 'atmosphere_transform_publication', $record )
 ```

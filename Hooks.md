@@ -75,6 +75,7 @@
 
 ## class-publication.php
 
+- [`atmosphere_publication_basic_theme`](atmosphere_publication_basic_theme) Filters the publication basicTheme object before record assembly.
 - [`atmosphere_publication_labels`](atmosphere_publication_labels) Filters the site.standard.publication self-labels object.
 - [`atmosphere_publication_show_in_discover`](atmosphere_publication_show_in_discover) Filters whether the publication appears in standard.site discovery.
 - [`atmosphere_transform_publication`](atmosphere_transform_publication) Filters the site.standard.publication record.

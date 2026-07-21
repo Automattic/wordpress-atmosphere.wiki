@@ -29,7 +29,7 @@ add_filter( 'atmosphere_publication_labels', 'my_atmosphere_publication_labels_c
 
 ## Files
 
-- [includes/transformer/class-publication.php:137](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-publication.php#L137)
+- [includes/transformer/class-publication.php:161](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-publication.php#L161)
 ```php
 \apply_filters( 'atmosphere_publication_labels', null )
 ```
