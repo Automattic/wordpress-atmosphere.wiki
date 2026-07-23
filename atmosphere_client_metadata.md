@@ -59,7 +59,7 @@ add_filter( 'atmosphere_client_metadata', 'my_atmosphere_client_metadata_callbac
 
 ## Files
 
-- [includes/rest/class-client-metadata-controller.php:127](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/rest/class-client-metadata-controller.php#L127)
+- [includes/rest/class-client-metadata-controller.php:128](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/rest/class-client-metadata-controller.php#L128)
 ```php
 \apply_filters( 'atmosphere_client_metadata', $metadata )
 ```
