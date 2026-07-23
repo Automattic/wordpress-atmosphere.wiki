@@ -43,7 +43,7 @@ add_action( 'atmosphere_publish_post_result', 'my_atmosphere_publish_post_result
 \do_action( 'atmosphere_publish_post_result', $post, $result )
 ```
 
-- [includes/class-publisher.php:229](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/class-publisher.php#L229)
+- [includes/class-publisher.php:185](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/class-publisher.php#L185)
 ```php
 \do_action( 'atmosphere_publish_post_result', $post, $result )
 ```

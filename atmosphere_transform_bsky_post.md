@@ -42,12 +42,12 @@ add_filter( 'atmosphere_transform_bsky_post', 'my_atmosphere_transform_bsky_post
 		)
 ```
 
-- [includes/transformer/class-post.php:2952](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-post.php#L2952)
+- [includes/transformer/class-post.php:2982](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-post.php#L2982)
 ```php
 \apply_filters( 'atmosphere_transform_bsky_post', $record, $this->object, $context )
 ```
 
-- [includes/transformer/class-post.php:3019](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-post.php#L3019)
+- [includes/transformer/class-post.php:3049](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-post.php#L3049)
 ```php
 \apply_filters(
 			'atmosphere_transform_bsky_post',
