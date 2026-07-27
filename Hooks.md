@@ -14,6 +14,10 @@
 
 - [`atmosphere_backfill_query_chunk_size`](atmosphere_backfill_query_chunk_size) Filters the page size for the paged unsynced-posts walk.
 
+## class-base.php
+
+- [`the_content`](the_content)
+
 ## class-blocks.php
 
 - [`atmosphere_register_reactions_block`](atmosphere_register_reactions_block) Filters whether to register the Bluesky reactions block.
@@ -67,7 +71,6 @@
 - [`atmosphere_post_embed`](atmosphere_post_embed) Filters the embed attached to a Bluesky post record.
 - [`atmosphere_teaser_thread_posts`](atmosphere_teaser_thread_posts) Filters the default teaser-thread post texts.
 - [`atmosphere_transform_bsky_post`](atmosphere_transform_bsky_post) This filter is documented in Post::transform() above.
-- [`the_content`](the_content)
 
 ## class-preview.php
 
