@@ -15,25 +15,27 @@ Bluesky posts published before it was enabled.
  * Return false to publish documents only. Forward-only: it does not remove
  * Bluesky posts published before it was enabled.
  *
- * @param bool $enabled 
+ * @param bool    $enabled 
+ * @param WP_Post $post 
  * @return bool The filtered value.
  */
-function my_atmosphere_should_publish_bluesky_post_callback( bool $enabled ) {
+function my_atmosphere_should_publish_bluesky_post_callback( bool $enabled, WP_Post $post ) {
     // Your code here.
     return $enabled;
 }
-add_filter( 'atmosphere_should_publish_bluesky_post', 'my_atmosphere_should_publish_bluesky_post_callback' );
+add_filter( 'atmosphere_should_publish_bluesky_post', 'my_atmosphere_should_publish_bluesky_post_callback', 10, 2 );
 ```
 
 ## Parameters
 
 - *`bool`* `$enabled` Whether to publish the Bluesky companion post. Default true.
+- *`WP_Post`* `$post` The post being published.
 
 ## Files
 
-- [includes/functions.php:995](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/functions.php#L995)
+- [includes/functions.php:999](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/functions.php#L999)
 ```php
-\apply_filters( 'atmosphere_should_publish_bluesky_post', true )
+\apply_filters( 'atmosphere_should_publish_bluesky_post', true, $post )
 ```
 
 
