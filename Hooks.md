@@ -17,6 +17,7 @@
 
 ## class-base.php
 
+- [`atmosphere_record_tags`](atmosphere_record_tags) Filters the tag list for a post's AT Protocol records.
 - [`the_content`](the_content)
 
 ## class-blocks.php
