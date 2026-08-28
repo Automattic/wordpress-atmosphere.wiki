@@ -27,7 +27,7 @@ add_filter( 'atmosphere_should_sync_replies', 'my_atmosphere_should_sync_replies
 
 ## Files
 
-- [includes/functions.php:924](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/functions.php#L924)
+- [includes/functions.php:968](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/functions.php#L968)
 ```php
 \apply_filters( 'atmosphere_should_sync_replies', $enabled )
 ```

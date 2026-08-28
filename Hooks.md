@@ -2,6 +2,7 @@
 ## class-api.php
 
 - [`atmosphere_pre_apply_writes`](atmosphere_pre_apply_writes) Short-circuits the applyWrites call before it reaches the PDS.
+- [`atmosphere_pre_get_record`](atmosphere_pre_get_record) Short-circuits a getRecord read before the HTTP layer.
 - [`atmosphere_pre_upload_blob`](atmosphere_pre_upload_blob) Short-circuits the uploadBlob call before it reaches the PDS.
 
 ## class-atmosphere.php
@@ -96,6 +97,10 @@
 - [`atmosphere_reaction_synced`](atmosphere_reaction_synced) Fires after a Bluesky reaction is synced as a WordPress comment.
 - [`atmosphere_reply_backfill_batch_size`](atmosphere_reply_backfill_batch_size) Filters how many posts the automatic reply backfill checks per run.
 - [`atmosphere_should_sync_reply`](atmosphere_should_sync_reply) Filters whether a reply should be synced as a WordPress comment.
+
+## class-threadgate.php
+
+- [`atmosphere_transform_threadgate`](atmosphere_transform_threadgate) Filters the app.bsky.feed.threadgate record before publishing.
 
 ## functions.php
 

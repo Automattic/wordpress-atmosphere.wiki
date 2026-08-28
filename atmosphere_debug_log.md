@@ -37,7 +37,7 @@ add_filter( 'atmosphere_debug_log', 'my_atmosphere_debug_log_callback', 10, 2 );
 
 ## Files
 
-- [includes/functions.php:1036](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/functions.php#L1036)
+- [includes/functions.php:1080](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/functions.php#L1080)
 ```php
 \apply_filters(
 		'atmosphere_debug_log',
