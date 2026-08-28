@@ -54,6 +54,10 @@
 
 - [`atmosphere_mention_didweb_fallback`](atmosphere_mention_didweb_fallback) Filters whether an unresolvable handle falls back to `did:web:<handle>`.
 
+## class-health-check.php
+
+- [`https_local_ssl_verify`](https_local_ssl_verify) This filter is documented in wp-includes/class-wp-http-streams.php
+
 ## class-markpub.php
 
 - [`atmosphere_html_to_markdown`](atmosphere_html_to_markdown) Filters the markdown produced from post content.
