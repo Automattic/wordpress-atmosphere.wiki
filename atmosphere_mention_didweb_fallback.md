@@ -13,7 +13,12 @@ return true to restore the pre-1.0 fallback and keep the mention
 even through a transient resolver blip.
 
 
-definitive miss from a transient network failure).
+definitive miss (`atmosphere_resolve_handle`:
+the host answered, but advertises no DID) from a
+transient failure (`http_request_failed` for a
+connection-level error, `atmosphere_upstream_error`
+or `atmosphere_upstream_rate_limited` for a non-2xx
+from the handle's host).
 
 ## Auto-generated Example
 
@@ -33,7 +38,12 @@ definitive miss from a transient network failure).
  * even through a transient resolver blip.
  * 
  * 
- * definitive miss from a transient network failure).
+ * definitive miss (`atmosphere_resolve_handle`:
+ * the host answered, but advertises no DID) from a
+ * transient failure (`http_request_failed` for a
+ * connection-level error, `atmosphere_upstream_error`
+ * or `atmosphere_upstream_rate_limited` for a non-2xx
+ * from the handle's host).
  *
  * @param bool     $fallback 
  * @param string   $handle 
@@ -51,11 +61,11 @@ add_filter( 'atmosphere_mention_didweb_fallback', 'my_atmosphere_mention_didweb_
 
 - *`bool`* `$fallback` Whether to fall back to `did:web:<handle>`. Default false.
 - *`string`* `$handle` The handle that failed to resolve.
-- *`WP_Error`* `$error` The resolver error (its code distinguishes a
+- *`WP_Error`* `$error` The resolver error. Its code distinguishes a
 
 ## Files
 
-- [includes/transformer/class-facet.php:668](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-facet.php#L668)
+- [includes/transformer/class-facet.php:673](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-facet.php#L673)
 ```php
 \apply_filters( 'atmosphere_mention_didweb_fallback', false, $handle, $did )
 ```
