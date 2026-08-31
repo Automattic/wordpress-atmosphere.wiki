@@ -29,7 +29,7 @@ add_filter( 'atmosphere_handle_typeahead_url', 'my_atmosphere_handle_typeahead_u
 
 ## Files
 
-- [includes/functions.php:184](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/functions.php#L184)
+- [includes/functions.php:247](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/functions.php#L247)
 ```php
 \apply_filters(
 		'atmosphere_handle_typeahead_url',
