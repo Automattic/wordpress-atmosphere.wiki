@@ -39,7 +39,7 @@ add_filter( 'atmosphere_at_tags', 'my_atmosphere_at_tags_callback' );
 
 ## Files
 
-- [includes/class-atmosphere.php:843](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/class-atmosphere.php#L843)
+- [includes/class-atmosphere.php:844](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/class-atmosphere.php#L844)
 ```php
 \apply_filters( 'atmosphere_at_tags', $tags )
 ```
