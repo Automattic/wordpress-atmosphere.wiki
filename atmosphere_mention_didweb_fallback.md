@@ -65,7 +65,7 @@ add_filter( 'atmosphere_mention_didweb_fallback', 'my_atmosphere_mention_didweb_
 
 ## Files
 
-- [includes/transformer/class-facet.php:673](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-facet.php#L673)
+- [includes/transformer/class-facet.php:712](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-facet.php#L712)
 ```php
 \apply_filters( 'atmosphere_mention_didweb_fallback', false, $handle, $did )
 ```
