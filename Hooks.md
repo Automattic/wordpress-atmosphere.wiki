@@ -113,6 +113,7 @@
 - [`atmosphere_connection_only_mode`](atmosphere_connection_only_mode) Filters whether ATmosphere runs purely as a connection layer.
 - [`atmosphere_debug_log`](atmosphere_debug_log) Filters whether an ATmosphere debug message is written to the error log.
 - [`atmosphere_handle_typeahead_url`](atmosphere_handle_typeahead_url) Filters the handle typeahead endpoint used across the plugin's admin UI.
+- [`atmosphere_reconnect_url`](atmosphere_reconnect_url) Filters where every reconnect prompt sends the reader.
 - [`atmosphere_should_auto_publish`](atmosphere_should_auto_publish) Filters whether posts are automatically cross-posted to Bluesky on publish.
 - [`atmosphere_should_publish_bluesky_post`](atmosphere_should_publish_bluesky_post) Filters whether a companion Bluesky feed post is published alongside the
 - [`atmosphere_should_publish_comments`](atmosphere_should_publish_comments) Filters whether local WordPress comments may be published to Bluesky as replies.

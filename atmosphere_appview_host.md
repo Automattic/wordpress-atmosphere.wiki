@@ -41,7 +41,7 @@ add_filter( 'atmosphere_appview_host', 'my_atmosphere_appview_host_callback', 10
 
 ## Files
 
-- [includes/functions.php:84](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/functions.php#L84)
+- [includes/functions.php:85](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/functions.php#L85)
 ```php
 \apply_filters( 'atmosphere_appview_host', 'bsky.app', $path, $context )
 ```
