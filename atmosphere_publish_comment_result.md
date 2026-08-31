@@ -31,12 +31,12 @@ add_action( 'atmosphere_publish_comment_result', 'my_atmosphere_publish_comment_
 
 ## Files
 
-- [includes/class-publisher.php:2369](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/class-publisher.php#L2369)
+- [includes/class-publisher.php:2389](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/class-publisher.php#L2389)
 ```php
 \do_action( 'atmosphere_publish_comment_result', $comment, $result )
 ```
 
-- [includes/class-publisher.php:2405](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/class-publisher.php#L2405)
+- [includes/class-publisher.php:2425](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/class-publisher.php#L2425)
 ```php
 \do_action( 'atmosphere_publish_comment_result', $comment, $result )
 ```
