@@ -19,7 +19,6 @@
 ## class-base.php
 
 - [`atmosphere_record_tags`](atmosphere_record_tags) Filters the tag list for a post's AT Protocol records.
-- [`the_content`](the_content)
 
 ## class-blocks.php
 
@@ -58,6 +57,10 @@
 
 - [`https_local_ssl_verify`](https_local_ssl_verify) This filter is documented in wp-includes/class-wp-http-streams.php
 
+## class-jetpack.php
+
+- [`atmosphere_paywall_content_filters`](atmosphere_paywall_content_filters) Filters the `the_content` callbacks treated as the paywall.
+
 ## class-markpub.php
 
 - [`atmosphere_html_to_markdown`](atmosphere_html_to_markdown) Filters the markdown produced from post content.
@@ -78,6 +81,11 @@
 - [`atmosphere_post_embed`](atmosphere_post_embed) Filters the embed attached to a Bluesky post record.
 - [`atmosphere_teaser_thread_posts`](atmosphere_teaser_thread_posts) Filters the default teaser-thread post texts.
 - [`atmosphere_transform_bsky_post`](atmosphere_transform_bsky_post) This filter is documented in Post::transform() above.
+
+## class-pre-publish-controller.php
+
+- [`atmosphere_post_projection`](atmosphere_post_projection)
+- [`atmosphere_pre_projection`](atmosphere_pre_projection)
 
 ## class-preview.php
 
@@ -113,6 +121,11 @@
 - [`atmosphere_connection_only_mode`](atmosphere_connection_only_mode) Filters whether ATmosphere runs purely as a connection layer.
 - [`atmosphere_debug_log`](atmosphere_debug_log) Filters whether an ATmosphere debug message is written to the error log.
 - [`atmosphere_handle_typeahead_url`](atmosphere_handle_typeahead_url) Filters the handle typeahead endpoint used across the plugin's admin UI.
+- [`atmosphere_is_post_gated`](atmosphere_is_post_gated) Filters whether a post counts as gated.
+- [`atmosphere_post_render_publishable_content`](atmosphere_post_render_publishable_content) Fires after ATmosphere renders a post's publishable content.
+- [`atmosphere_pre_render_publishable_content`](atmosphere_pre_render_publishable_content) Fires before ATmosphere renders a post's publishable content.
+- [`atmosphere_publishable_content`](atmosphere_publishable_content) Filters the portion of a post's content that is safe to federate.
+- [`atmosphere_publishable_content_cache_key`](atmosphere_publishable_content_cache_key) The default key covers the post ID and its stored content. Integrations
 - [`atmosphere_reconnect_url`](atmosphere_reconnect_url) Filters where every reconnect prompt sends the reader.
 - [`atmosphere_should_auto_publish`](atmosphere_should_auto_publish) Filters whether posts are automatically cross-posted to Bluesky on publish.
 - [`atmosphere_should_publish_bluesky_post`](atmosphere_should_publish_bluesky_post) Filters whether a companion Bluesky feed post is published alongside the
@@ -120,6 +133,7 @@
 - [`atmosphere_should_sync_publication`](atmosphere_should_sync_publication) Filters whether the site.standard.publication record is synced automatically.
 - [`atmosphere_should_sync_reactions`](atmosphere_should_sync_reactions) Filters whether Bluesky likes and reposts are imported as comments.
 - [`atmosphere_should_sync_replies`](atmosphere_should_sync_replies) Filters whether Bluesky replies are imported as comments.
+- [`the_content`](the_content) Fires before ATmosphere renders a post's publishable content.
 
 ## render.php
 

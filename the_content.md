@@ -1,38 +1,37 @@
+
+Fires before ATmosphere renders a post's publishable content.
+
+Membership integrations suspend their own `the_content` gating here so it
+does not overwrite the already-narrowed body. Must be mirrored by
+
 ## Auto-generated Example
 
 ```php
 /**
- * Callback function for the 'the_content' filter.
+ * Fires before ATmosphere renders a post's publishable content.
+ * 
+ * Membership integrations suspend their own `the_content` gating here so it
+ * does not overwrite the already-narrowed body. Must be mirrored by.
  *
- * @param mixed $post_content 
- * @return mixed The filtered value.
+ * @param WP_Post $post 
+ * @return WP_Post The filtered value.
  */
-function my_the_content_callback( $post_content ) {
+function my_the_content_callback( WP_Post $post ) {
     // Your code here.
-    return $post_content;
+    return $post;
 }
 add_filter( 'the_content', 'my_the_content_callback' );
 ```
 
 ## Parameters
 
-- `$post_content` Other variable names: `$object->post_content`
+- *`WP_Post`* `$post` The post being rendered.
 
 ## Files
 
-- [includes/transformer/class-base.php:389](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-base.php#L389)
+- [includes/functions.php:1376](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/functions.php#L1376)
 ```php
-\apply_filters( 'the_content', $post->post_content )
-```
-
-- [includes/transformer/class-post.php:2056](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-post.php#L2056)
-```php
-\apply_filters( 'the_content', $this->object->post_content )
-```
-
-- [includes/content-parser/class-parser-base.php:143](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/content-parser/class-parser-base.php#L143)
-```php
-\apply_filters( 'the_content', $post->post_content )
+\apply_filters( 'the_content', $content )
 ```
 
 

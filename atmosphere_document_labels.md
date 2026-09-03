@@ -31,7 +31,7 @@ add_filter( 'atmosphere_document_labels', 'my_atmosphere_document_labels_callbac
 
 ## Files
 
-- [includes/transformer/class-document.php:196](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-document.php#L196)
+- [includes/transformer/class-document.php:197](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-document.php#L197)
 ```php
 \apply_filters( 'atmosphere_document_labels', null, $this->object )
 ```

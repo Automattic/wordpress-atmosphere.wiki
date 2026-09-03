@@ -31,7 +31,7 @@ add_filter( 'atmosphere_transform_document', 'my_atmosphere_transform_document_c
 
 ## Files
 
-- [includes/transformer/class-document.php:242](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-document.php#L242)
+- [includes/transformer/class-document.php:243](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-document.php#L243)
 ```php
 \apply_filters( 'atmosphere_transform_document', $record, $this->object )
 ```

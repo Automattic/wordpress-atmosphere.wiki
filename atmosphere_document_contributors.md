@@ -35,7 +35,7 @@ add_filter( 'atmosphere_document_contributors', 'my_atmosphere_document_contribu
 
 ## Files
 
-- [includes/transformer/class-document.php:217](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-document.php#L217)
+- [includes/transformer/class-document.php:218](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-document.php#L218)
 ```php
 \apply_filters( 'atmosphere_document_contributors', null, $this->object )
 ```

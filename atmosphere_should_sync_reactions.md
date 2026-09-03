@@ -27,7 +27,7 @@ add_filter( 'atmosphere_should_sync_reactions', 'my_atmosphere_should_sync_react
 
 ## Files
 
-- [includes/functions.php:1246](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/functions.php#L1246)
+- [includes/functions.php:1520](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/functions.php#L1520)
 ```php
 \apply_filters( 'atmosphere_should_sync_reactions', $enabled )
 ```

@@ -67,7 +67,7 @@ add_filter( 'atmosphere_record_tags', 'my_atmosphere_record_tags_callback', 10, 
 
 ## Files
 
-- [includes/transformer/class-base.php:265](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-base.php#L265)
+- [includes/transformer/class-base.php:268](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-base.php#L268)
 ```php
 \apply_filters( 'atmosphere_record_tags', $tags, $post )
 ```
