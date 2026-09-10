@@ -25,14 +25,14 @@ add_filter( 'atmosphere_reactions_max_items', 'my_atmosphere_reactions_max_items
 apply_filters( 'atmosphere_reactions_max_items', 50 )
 ```
 
-- [src/reactions/render.php:83](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/src/reactions/render.php#L83)
-```php
-apply_filters( 'atmosphere_reactions_max_items', 50 )
-```
-
 - [includes/rest/class-reactions-controller.php:98](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/rest/class-reactions-controller.php#L98)
 ```php
 \apply_filters( 'atmosphere_reactions_max_items', 50 )
+```
+
+- [src/reactions/render.php:83](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/src/reactions/render.php#L83)
+```php
+apply_filters( 'atmosphere_reactions_max_items', 50 )
 ```
 
 
