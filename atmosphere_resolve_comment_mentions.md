@@ -41,7 +41,7 @@ add_filter( 'atmosphere_resolve_comment_mentions', 'my_atmosphere_resolve_commen
 
 ## Files
 
-- [includes/transformer/class-comment.php:129](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-comment.php#L129)
+- [includes/transformer/class-comment.php:128](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-comment.php#L128)
 ```php
 \apply_filters( 'atmosphere_resolve_comment_mentions', false, $comment )
 ```

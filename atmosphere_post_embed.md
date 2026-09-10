@@ -101,7 +101,7 @@ add_filter( 'atmosphere_post_embed', 'my_atmosphere_post_embed_callback', 10, 3 
 
 ## Files
 
-- [includes/transformer/class-post.php:1990](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-post.php#L1990)
+- [includes/transformer/class-post.php:1963](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-post.php#L1963)
 ```php
 \apply_filters( 'atmosphere_post_embed', $embed, $this->object, $strategy )
 ```

@@ -30,7 +30,7 @@ add_filter( 'atmosphere_long_form_composition', 'my_atmosphere_long_form_composi
 \apply_filters( 'atmosphere_long_form_composition', 'link-card', $this->object )
 ```
 
-- [includes/transformer/class-post.php:2448](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-post.php#L2448)
+- [includes/transformer/class-post.php:2421](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-post.php#L2421)
 ```php
 \apply_filters( 'atmosphere_long_form_composition', 'link-card', $this->object )
 ```

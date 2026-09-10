@@ -31,7 +31,7 @@ add_filter( 'atmosphere_transform_comment', 'my_atmosphere_transform_comment_cal
 
 ## Files
 
-- [includes/transformer/class-comment.php:145](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-comment.php#L145)
+- [includes/transformer/class-comment.php:144](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-comment.php#L144)
 ```php
 \apply_filters( 'atmosphere_transform_comment', $record, $comment )
 ```

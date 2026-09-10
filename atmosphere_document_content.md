@@ -27,7 +27,7 @@ add_filter( 'atmosphere_document_content', 'my_atmosphere_document_content_callb
 
 ## Files
 
-- [includes/transformer/class-document.php:381](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-document.php#L381)
+- [includes/transformer/class-document.php:365](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-document.php#L365)
 ```php
 \apply_filters( 'atmosphere_document_content', $content, $this->object, $parser )
 ```
