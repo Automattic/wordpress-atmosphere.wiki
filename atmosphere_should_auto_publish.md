@@ -31,7 +31,7 @@ add_filter( 'atmosphere_should_auto_publish', 'my_atmosphere_should_auto_publish
 
 ## Files
 
-- [includes/functions.php:1492](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/functions.php#L1492)
+- [includes/functions.php:1520](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/functions.php#L1520)
 ```php
 \apply_filters( 'atmosphere_should_auto_publish', $enabled )
 ```

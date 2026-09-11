@@ -61,6 +61,10 @@
 
 - [`atmosphere_paywall_content_filters`](atmosphere_paywall_content_filters) Filters the `the_content` callbacks treated as the paywall.
 
+## class-link.php
+
+- [`atmosphere_link`](atmosphere_link) Filters the short link for a post.
+
 ## class-markpub.php
 
 - [`atmosphere_html_to_markdown`](atmosphere_html_to_markdown) Filters the markdown produced from post content.
@@ -127,6 +131,7 @@
 - [`atmosphere_publishable_content`](atmosphere_publishable_content) Filters the portion of a post's content that is safe to federate.
 - [`atmosphere_publishable_content_cache_key`](atmosphere_publishable_content_cache_key) The default key covers the post ID and its stored content. Integrations
 - [`atmosphere_reconnect_url`](atmosphere_reconnect_url) Filters where every reconnect prompt sends the reader.
+- [`atmosphere_should_advertise_shortlink`](atmosphere_should_advertise_shortlink) Filters whether the record-id link is advertised as `rel=shortlink`.
 - [`atmosphere_should_auto_publish`](atmosphere_should_auto_publish) Filters whether posts are automatically cross-posted to Bluesky on publish.
 - [`atmosphere_should_publish_bluesky_post`](atmosphere_should_publish_bluesky_post) Filters whether a companion Bluesky feed post is published alongside the
 - [`atmosphere_should_publish_comments`](atmosphere_should_publish_comments) Filters whether local WordPress comments may be published to Bluesky as replies.

@@ -18,7 +18,7 @@ add_action( 'atmosphere_publishing', 'my_atmosphere_publishing_callback' );
 
 ## Files
 
-- [includes/class-atmosphere.php:1212](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/class-atmosphere.php#L1212)
+- [includes/class-atmosphere.php:1219](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/class-atmosphere.php#L1219)
 ```php
 \do_action( 'atmosphere_publishing', $post )
 ```

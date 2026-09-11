@@ -29,7 +29,7 @@ add_filter( 'the_content', 'my_the_content_callback' );
 
 ## Files
 
-- [includes/functions.php:1376](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/functions.php#L1376)
+- [includes/functions.php:1404](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/functions.php#L1404)
 ```php
 \apply_filters( 'the_content', $content )
 ```
