@@ -27,7 +27,7 @@ add_filter( 'atmosphere_should_sync_publication', 'my_atmosphere_should_sync_pub
 
 ## Files
 
-- [includes/functions.php:1606](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/functions.php#L1606)
+- [includes/functions.php:1625](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/functions.php#L1625)
 ```php
 \apply_filters( 'atmosphere_should_sync_publication', $enabled )
 ```

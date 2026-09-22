@@ -33,7 +33,7 @@ add_filter( 'atmosphere_should_publish_comments', 'my_atmosphere_should_publish_
 
 ## Files
 
-- [includes/functions.php:640](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/functions.php#L640)
+- [includes/functions.php:655](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/functions.php#L655)
 ```php
 \apply_filters( 'atmosphere_should_publish_comments', $enabled )
 ```
