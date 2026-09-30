@@ -37,7 +37,7 @@ add_filter( 'atmosphere_appview_url', 'my_atmosphere_appview_url_callback', 10, 
 
 ## Files
 
-- [includes/functions.php:103](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/functions.php#L103)
+- [includes/functions.php:128](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/functions.php#L128)
 ```php
 \apply_filters( 'atmosphere_appview_url', $url, $path, $context )
 ```
