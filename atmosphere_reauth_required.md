@@ -35,9 +35,9 @@ add_action( 'atmosphere_reauth_required', 'my_atmosphere_reauth_required_callbac
 
 ## Files
 
-- [includes/oauth/class-client.php:1804](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/oauth/class-client.php#L1804)
+- [includes/oauth/class-client.php:2000](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/oauth/class-client.php#L2000)
 ```php
-\do_action( 'atmosphere_reauth_required', (string) ( $current['did'] ?? '' ), $reason )
+\do_action( 'atmosphere_reauth_required', (string) ( $before['did'] ?? '' ), $reason )
 ```
 
 

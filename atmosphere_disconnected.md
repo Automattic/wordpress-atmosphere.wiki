@@ -23,13 +23,13 @@ add_action( 'atmosphere_disconnected', 'my_atmosphere_disconnected_callback' );
 
 ## Parameters
 
-- `string` $did The DID of the account that was disconnected, or '' if unknown. Other variable names: `$is_array`
+- `string` $did The DID of the account that was disconnected, or '' if unknown. Other variable names: `$`
 
 ## Files
 
-- [includes/oauth/class-client.php:2213](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/oauth/class-client.php#L2213)
+- [includes/oauth/class-client.php:2395](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/oauth/class-client.php#L2395)
 ```php
-\do_action( 'atmosphere_disconnected', \is_array( $conn ) ? (string) ( $conn['did'] ?? '' ) : '' )
+\do_action( 'atmosphere_disconnected', (string) ( $conn['did'] ?? '' ) )
 ```
 
 
