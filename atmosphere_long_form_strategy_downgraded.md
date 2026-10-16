@@ -37,17 +37,17 @@ add_action( 'atmosphere_long_form_strategy_downgraded', 'my_atmosphere_long_form
 
 ## Files
 
-- [includes/transformer/class-post.php:2447](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-post.php#L2447)
+- [includes/transformer/class-post.php:2456](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-post.php#L2456)
 ```php
 \do_action( 'atmosphere_long_form_strategy_downgraded', $this->object, $strategy, 'link-card' )
 ```
 
-- [includes/transformer/class-post.php:2455](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-post.php#L2455)
+- [includes/transformer/class-post.php:2464](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-post.php#L2464)
 ```php
 \do_action( 'atmosphere_long_form_strategy_downgraded', $this->object, $strategy, 'link-card' )
 ```
 
-- [includes/transformer/class-post.php:2526](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-post.php#L2526)
+- [includes/transformer/class-post.php:2535](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-post.php#L2535)
 ```php
 \do_action( 'atmosphere_long_form_strategy_downgraded', $this->object, $strategy, 'link-card' )
 ```

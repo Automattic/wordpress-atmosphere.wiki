@@ -1,35 +1,26 @@
-
-Fires before ATmosphere renders a post's publishable content.
-
-Membership integrations suspend their own `the_content` gating here so it
-does not overwrite the already-narrowed body. Must be mirrored by
-
 ## Auto-generated Example
 
 ```php
 /**
- * Fires before ATmosphere renders a post's publishable content.
- * 
- * Membership integrations suspend their own `the_content` gating here so it
- * does not overwrite the already-narrowed body. Must be mirrored by.
+ * Callback function for the 'the_content' filter.
  *
- * @param WP_Post $post 
- * @return WP_Post The filtered value.
+ * @param mixed $content 
+ * @return mixed The filtered value.
  */
-function my_the_content_callback( WP_Post $post ) {
+function my_the_content_callback( $content ) {
     // Your code here.
-    return $post;
+    return $content;
 }
 add_filter( 'the_content', 'my_the_content_callback' );
 ```
 
 ## Parameters
 
-- *`WP_Post`* `$post` The post being rendered.
+- `$content`
 
 ## Files
 
-- [includes/functions.php:1448](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/functions.php#L1448)
+- [includes/functions.php:1480](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/functions.php#L1480)
 ```php
 \apply_filters( 'the_content', $content )
 ```

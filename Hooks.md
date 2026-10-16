@@ -138,7 +138,7 @@
 - [`atmosphere_should_sync_publication`](atmosphere_should_sync_publication) Filters whether the site.standard.publication record is synced automatically.
 - [`atmosphere_should_sync_reactions`](atmosphere_should_sync_reactions) Filters whether Bluesky likes and reposts are imported as comments.
 - [`atmosphere_should_sync_replies`](atmosphere_should_sync_replies) Filters whether Bluesky replies are imported as comments.
-- [`the_content`](the_content) Fires before ATmosphere renders a post's publishable content.
+- [`the_content`](the_content)
 
 ## render.php
 
