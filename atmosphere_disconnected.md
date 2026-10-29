@@ -27,7 +27,7 @@ add_action( 'atmosphere_disconnected', 'my_atmosphere_disconnected_callback' );
 
 ## Files
 
-- [includes/oauth/class-client.php:2395](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/oauth/class-client.php#L2395)
+- [includes/oauth/class-client.php:2410](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/oauth/class-client.php#L2410)
 ```php
 \do_action( 'atmosphere_disconnected', (string) ( $conn['did'] ?? '' ) )
 ```
