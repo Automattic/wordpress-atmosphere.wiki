@@ -41,7 +41,7 @@ add_filter( 'atmosphere_publishable_content', 'my_atmosphere_publishable_content
 
 ## Files
 
-- [includes/functions.php:1277](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/functions.php#L1277)
+- [includes/functions.php:1286](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/functions.php#L1286)
 ```php
 \apply_filters( 'atmosphere_publishable_content', $post->post_content, $post )
 ```
