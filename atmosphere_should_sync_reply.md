@@ -6,11 +6,12 @@ resolved, immediately before any work that depends on the reply
 being kept (author profile resolution, comment row insert,
 comment-meta writes). Return false to skip the insert.
 
-Use case: consumers publishing multi-record threads from their
-own DID may want to skip the round-tripped self-replies that
-`Reaction_Sync` would otherwise ingest as comments. The filter
-is intentionally policy-free upstream so consumers can express
-whatever discriminator fits their publishing strategy.
+Records the plugin published itself, such as the follow-up posts
+of a teaser thread, are already skipped before this filter runs.
+Use case: a site that does not want replies the connected account
+writes by hand on Bluesky can return false for its own DID. The
+filter is intentionally policy-free upstream so consumers can
+express whatever discriminator fits their publishing strategy.
 
 ## Auto-generated Example
 
@@ -23,11 +24,12 @@ whatever discriminator fits their publishing strategy.
  * being kept (author profile resolution, comment row insert,
  * comment-meta writes). Return false to skip the insert.
  * 
- * Use case: consumers publishing multi-record threads from their
- * own DID may want to skip the round-tripped self-replies that
- * `Reaction_Sync` would otherwise ingest as comments. The filter
- * is intentionally policy-free upstream so consumers can express
- * whatever discriminator fits their publishing strategy.
+ * Records the plugin published itself, such as the follow-up posts
+ * of a teaser thread, are already skipped before this filter runs.
+ * Use case: a site that does not want replies the connected account
+ * writes by hand on Bluesky can return false for its own DID. The
+ * filter is intentionally policy-free upstream so consumers can
+ * express whatever discriminator fits their publishing strategy.
  *
  * @param bool  $should 
  * @param array $notification 
@@ -51,7 +53,7 @@ add_filter( 'atmosphere_should_sync_reply', 'my_atmosphere_should_sync_reply_cal
 
 ## Files
 
-- [includes/class-reaction-sync.php:1491](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/class-reaction-sync.php#L1491)
+- [includes/class-reaction-sync.php:1505](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/class-reaction-sync.php#L1505)
 ```php
 \apply_filters(
 			'atmosphere_should_sync_reply',
