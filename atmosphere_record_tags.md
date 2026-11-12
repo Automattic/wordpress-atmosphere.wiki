@@ -12,9 +12,11 @@ This is the filter to reach for rather than
 those run after the cap, so dropping a tag there shortens the
 list instead of making room for the next one.
 
-The return value is normalized before use. Entries that are
-not strings are dropped, the rest are trimmed, empties are
-removed, and the result is de-duplicated and capped again at
+Names arrive as WordPress stores them, entity-encoded
+(`Rock &amp; Roll`). The return value is normalized before
+use. Entries that are not strings are dropped, the rest are
+entity-decoded and trimmed, empties are removed, and the
+result is de-duplicated and capped again at
 carries, not how long each one is: both lexicons also bound a
 single tag (64 graphemes for `app.bsky.feed.post`), and an
 over-long entry is passed through as-is, exactly as an
@@ -39,9 +41,11 @@ them short itself.
  * those run after the cap, so dropping a tag there shortens the
  * list instead of making room for the next one.
  * 
- * The return value is normalized before use. Entries that are
- * not strings are dropped, the rest are trimmed, empties are
- * removed, and the result is de-duplicated and capped again at
+ * Names arrive as WordPress stores them, entity-encoded
+ * (`Rock &amp; Roll`). The return value is normalized before
+ * use. Entries that are not strings are dropped, the rest are
+ * entity-decoded and trimmed, empties are removed, and the
+ * result is de-duplicated and capped again at
  * carries, not how long each one is: both lexicons also bound a
  * single tag (64 graphemes for `app.bsky.feed.post`), and an
  * over-long entry is passed through as-is, exactly as an
@@ -67,7 +71,7 @@ add_filter( 'atmosphere_record_tags', 'my_atmosphere_record_tags_callback', 10, 
 
 ## Files
 
-- [includes/transformer/class-base.php:325](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-base.php#L325)
+- [includes/transformer/class-base.php:327](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/transformer/class-base.php#L327)
 ```php
 \apply_filters( 'atmosphere_record_tags', $tags, $post )
 ```
