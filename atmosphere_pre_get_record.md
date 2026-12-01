@@ -35,7 +35,7 @@ add_filter( 'atmosphere_pre_get_record', 'my_atmosphere_pre_get_record_callback'
 
 ## Files
 
-- [includes/class-api.php:628](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/class-api.php#L628)
+- [includes/class-api.php:631](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/class-api.php#L631)
 ```php
 \apply_filters( 'atmosphere_pre_get_record', null, $collection, $rkey )
 ```

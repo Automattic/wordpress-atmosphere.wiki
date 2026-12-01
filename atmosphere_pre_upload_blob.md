@@ -41,7 +41,7 @@ add_filter( 'atmosphere_pre_upload_blob', 'my_atmosphere_pre_upload_blob_callbac
 
 ## Files
 
-- [includes/class-api.php:467](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/class-api.php#L467)
+- [includes/class-api.php:470](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/class-api.php#L470)
 ```php
 \apply_filters( 'atmosphere_pre_upload_blob', null, $file_path, $mime_type )
 ```
