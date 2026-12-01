@@ -10,6 +10,7 @@
 - [`atmosphere_at_tags`](atmosphere_at_tags) Filters the AT Tags emitted in the page head.
 - [`atmosphere_publish_post_skipped`](atmosphere_publish_post_skipped) Fires when a post that would have been shared to Bluesky is skipped.
 - [`atmosphere_publish_retry_delays`](atmosphere_publish_retry_delays) Filters the backoff ladder for transient publish/update failures.
+- [`atmosphere_publishable_comment_types`](atmosphere_publishable_comment_types) Filters the comment types that may be published to Bluesky.
 - [`atmosphere_publishing`](atmosphere_publishing)
 - [`atmosphere_should_publish_comment`](atmosphere_should_publish_comment) Filters whether a comment should be published to Bluesky.
 
