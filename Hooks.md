@@ -115,6 +115,10 @@
 - [`atmosphere_reply_backfill_batch_size`](atmosphere_reply_backfill_batch_size) Filters how many posts the automatic reply backfill checks per run.
 - [`atmosphere_should_sync_reply`](atmosphere_should_sync_reply) Filters whether a reply should be synced as a WordPress comment.
 
+## class-reactions-controller.php
+
+- [`atmosphere_reactions_max_items`](atmosphere_reactions_max_items)
+
 ## class-threadgate.php
 
 - [`atmosphere_transform_threadgate`](atmosphere_transform_threadgate) Filters the app.bsky.feed.threadgate record before publishing.
@@ -140,7 +144,3 @@
 - [`atmosphere_should_sync_reactions`](atmosphere_should_sync_reactions) Filters whether Bluesky likes and reposts are imported as comments.
 - [`atmosphere_should_sync_replies`](atmosphere_should_sync_replies) Filters whether Bluesky replies are imported as comments.
 - [`the_content`](the_content)
-
-## render.php
-
-- [`atmosphere_reactions_max_items`](atmosphere_reactions_max_items)
