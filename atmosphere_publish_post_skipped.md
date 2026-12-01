@@ -31,7 +31,7 @@ add_action( 'atmosphere_publish_post_skipped', 'my_atmosphere_publish_post_skipp
 
 ## Files
 
-- [includes/class-atmosphere.php:2689](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/class-atmosphere.php#L2689)
+- [includes/class-atmosphere.php:2691](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/class-atmosphere.php#L2691)
 ```php
 \do_action( 'atmosphere_publish_post_skipped', $post, $reason )
 ```
