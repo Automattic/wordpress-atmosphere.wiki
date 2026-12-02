@@ -39,7 +39,7 @@ add_filter( 'atmosphere_is_post_gated', 'my_atmosphere_is_post_gated_callback', 
 
 ## Files
 
-- [includes/functions.php:1398](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/functions.php#L1398)
+- [includes/functions.php:1402](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/functions.php#L1402)
 ```php
 \apply_filters( 'atmosphere_is_post_gated', $gated, $post )
 ```

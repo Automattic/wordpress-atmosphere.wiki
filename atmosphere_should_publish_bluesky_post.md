@@ -33,7 +33,7 @@ add_filter( 'atmosphere_should_publish_bluesky_post', 'my_atmosphere_should_publ
 
 ## Files
 
-- [includes/functions.php:1760](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/functions.php#L1760)
+- [includes/functions.php:1764](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/functions.php#L1764)
 ```php
 \apply_filters( 'atmosphere_should_publish_bluesky_post', true, $post )
 ```
