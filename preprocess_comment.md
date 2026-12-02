@@ -20,7 +20,7 @@ add_filter( 'preprocess_comment', 'my_preprocess_comment_callback' );
 
 ## Files
 
-- [includes/class-reaction-sync.php:1718](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/class-reaction-sync.php#L1718)
+- [includes/class-reaction-sync.php:1720](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/class-reaction-sync.php#L1720)
 ```php
 \apply_filters( 'preprocess_comment', \wp_slash( $comment_data ) )
 ```
