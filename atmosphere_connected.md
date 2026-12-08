@@ -31,7 +31,7 @@ add_action( 'atmosphere_connected', 'my_atmosphere_connected_callback', 10, 2 );
 
 ## Files
 
-- [includes/oauth/class-client.php:934](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/oauth/class-client.php#L934)
+- [includes/oauth/class-client.php:961](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/oauth/class-client.php#L961)
 ```php
 \do_action( 'atmosphere_connected', (string) $resolved['did'], (string) $resolved['handle'] )
 ```
