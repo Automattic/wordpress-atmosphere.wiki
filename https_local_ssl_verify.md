@@ -25,7 +25,7 @@ add_filter( 'https_local_ssl_verify', 'my_https_local_ssl_verify_callback', 10, 
 
 ## Files
 
-- [includes/wp-admin/class-health-check.php:381](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/wp-admin/class-health-check.php#L381)
+- [includes/wp-admin/class-health-check.php:393](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/wp-admin/class-health-check.php#L393)
 ```php
 \apply_filters( 'https_local_ssl_verify', false, $url )
 ```
