@@ -35,7 +35,7 @@ add_filter( 'atmosphere_reconnect_url', 'my_atmosphere_reconnect_url_callback' )
 
 ## Files
 
-- [includes/functions.php:1037](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/functions.php#L1037)
+- [includes/functions.php:1044](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/functions.php#L1044)
 ```php
 \apply_filters( 'atmosphere_reconnect_url', $url )
 ```

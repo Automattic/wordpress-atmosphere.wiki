@@ -27,7 +27,7 @@ add_filter( 'atmosphere_should_advertise_shortlink', 'my_atmosphere_should_adver
 
 ## Files
 
-- [includes/functions.php:708](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/functions.php#L708)
+- [includes/functions.php:715](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/functions.php#L715)
 ```php
 \apply_filters( 'atmosphere_should_advertise_shortlink', $enabled )
 ```
