@@ -33,7 +33,7 @@ add_filter( 'atmosphere_publishable_content_cache_key', 'my_atmosphere_publishab
 
 ## Files
 
-- [includes/functions.php:1374](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/functions.php#L1374)
+- [includes/functions.php:1382](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/functions.php#L1382)
 ```php
 \apply_filters( 'atmosphere_publishable_content_cache_key', $key, $post )
 ```

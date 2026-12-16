@@ -21,7 +21,7 @@ add_action( 'atmosphere_post_render_publishable_content', 'my_atmosphere_post_re
 
 ## Files
 
-- [includes/functions.php:1514](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/functions.php#L1514)
+- [includes/functions.php:1522](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/functions.php#L1522)
 ```php
 \do_action( 'atmosphere_post_render_publishable_content', $post )
 ```

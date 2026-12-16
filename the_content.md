@@ -20,7 +20,7 @@ add_filter( 'the_content', 'my_the_content_callback' );
 
 ## Files
 
-- [includes/functions.php:1500](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/functions.php#L1500)
+- [includes/functions.php:1508](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/functions.php#L1508)
 ```php
 \apply_filters( 'the_content', $content )
 ```

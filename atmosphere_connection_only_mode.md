@@ -35,7 +35,7 @@ add_filter( 'atmosphere_connection_only_mode', 'my_atmosphere_connection_only_mo
 
 ## Files
 
-- [includes/functions.php:1590](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/functions.php#L1590)
+- [includes/functions.php:1598](https://github.com/Automattic/wordpress-atmosphere/blob/trunk/includes/functions.php#L1598)
 ```php
 \apply_filters( 'atmosphere_connection_only_mode', false )
 ```
